@@ -96,7 +96,7 @@ In the rapidly evolving semiconductor industry, ensuring chip reliability is non
 
 As chips continue to grow in complexity, methodologies like UVM will remain central to innovation, helping ensure that the devices we rely on every day—from medical equipment to smartphones—work exactly as intended.
 
-**## FAQs**
+## **FAQs**
 
 **Q1. Why is UVM important in chip design?**
 
